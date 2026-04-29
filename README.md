@@ -1,0 +1,2 @@
+Deskripsi Singkat
+Proyek ini adalah website portofolio pribadi yang berisi 6 halaman. Website ini menampilkan profil, skills,project,Gallery,dan lain lain. Sesuai instruksi tugas html ini terdiri dari 6 halaman, memiliki navbar di tiap halaman, memakai grid-system dan memiliki komponen bootstrap.

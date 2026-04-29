@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Jovian Pieter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-offset="0" class="bg-light d-flex flex-column min-vh-100">
+    
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top p-3 bg-white shadow-sm" id="main-nav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="Home.html">Jovian Pieter</a>
+            <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Skills.html">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold text-primary border-bottom border-primary border-2" href="Projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-end bg-dark text-white" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold" id="offcanvasNavbarLabel">Jovian Pieter</h5>
+            <button type="button" class="btn-close text-reset btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="Skills.html">Skills</a></li>
+                <li class="nav-item"><a class="nav-link active" href="Projects.html">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <section id="projects" class="py-5 mt-5 flex-grow-1">
+        <div class="container py-4">
+            
+            <div class="row mb-5 text-center">
+                <div class="col">
+                    <h2 class="display-5 fw-bold mb-3">Karya & Proyek</h2>
+                    <p class="text-muted">Implementasi ide menjadi solusi digital melalui desain antarmuka dan penulisan kode.</p>
+                    <div class="mx-auto bg-primary section-title-underline"></div>
+                </div>
+            </div>
+
+            <div class="card border-0 shadow-sm mb-5 rounded-4 overflow-hidden hover-effect text-bg-dark">
+                <div class="row g-0 align-items-center">
+
+                    <div class="col-md-5 bg-black text-center p-3 h-100 d-flex align-items-center justify-content-center">
+                        <img src="/image/SmartHome.png" class="img-fluid rounded-3 shadow object-fit-cover" alt="Java Smart Home Hub">
+                    </div>
+                    
+                    <div class="col-md-7">
+                        <div class="card-body p-4 p-md-5">
+                            <span class="badge bg-info text-dark mb-2 px-3 py-2 rounded-pill">Java OOP</span>
+                            
+                            <h3 class="fw-bold mb-3 text-white">Java Smart Home Hub</h3>
+                            
+                            <p class="text-white-50 text-justify mb-4">
+                                Proyek simulasi sistem Smart Home terpusat yang dibangun menggunakan prinsip Object-Oriented Programming(OOP) dengan Java. Sistem ini dirancang untuk mengelola berbagai perangkat keras virtual seperti <code>SmartThermostat</code>, <code>SecurityCamera</code>, dan <code>OfflineRelay</code>. Implementasi utamanya menonjolkan penerapan class inheritance, interface, serta logika manajemen perangkat dan kalkulasi daya melalui <code>NetworkController</code>.
+                            </p>
+                            
+                            <a href="https://github.com/IMT-UC-Makassar/afl-2-case-study-smarthome-jovianpieter-1.git" class="btn btn-info rounded-pill px-4 fw-bold">
+                                <i class="bi bi-github me-1"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border-0 shadow-sm mb-5 rounded-4 overflow-hidden hover-effect">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-5 order-1 order-md-2">
+                        <img src="/image/TOH.png" class="img-fluid h-100 object-fit-cover" alt="Bicolor Tower of Hanoi">
+                    </div>
+                    <div class="col-md-7 order-2 order-md-1">
+                        <div class="card-body p-4 p-md-5">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2 px-3 py-2 rounded-pill">Java & Data Structures</span>
+                            <h3 class="fw-bold mb-3">Bicolor Tower of Hanoi Solver</h3>
+                            <p class="text-muted text-justify mb-4">
+                                Proyek implementasi algoritma dan struktur data tingkat lanjut. Membangun solver untuk variasi permainan Tower of Hanoi menggunakan bahasa pemrograman Java. Proyek ini sangat mengandalkan logika recursive backtracking.
+                            </p>
+                            <a href="https://github.com/IMT-UC-Makassar/ds-w8-afl2-tower-of-hanoi-jovianpieter.git" class="btn btn-outline-success rounded-pill px-4 fw-bold">
+                                <i class="bi bi-github me-1"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card border-0 shadow-sm mb-5 rounded-4 overflow-hidden hover-effect">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-5 bg-secondary bg-opacity-10 p-3 h-100 d-flex align-items-center justify-content-center">
+                        <img src="/image/Rstudio.png" class="img-fluid rounded-3 shadow object-fit-cover" alt="Roblox Studio Environment">
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body p-4 p-md-5">
+                            <span class="badge bg-primary bg-opacity-10 text-primary mb-2 px-3 py-2 rounded-pill">Game Development (Lua)</span>
+                            
+                            <h3 class="fw-bold mb-3">Roblox</h3>
+                            
+                            <p class="text-muted text-justify mb-4">
+                                Eksplorasi pengembangan game di dalam platform Roblox Studio. Proyek ini berfokus pada penulisan script untuk memanipulasi lingkungan 3D, mengatur dinamika perilaku kamera, serta merancang Graphical User Interface (GUI) yang interaktif untuk meningkatkan user experience saat bermain.
+                            </p>
+                            
+                            <a href="https://www.roblox.com/games/113821642780898/" class="btn btn-outline-primary rounded-pill px-4 fw-bold">
+                                <i class="bi bi-controller me-1"></i> Lihat Detail
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Jovian Pieter. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
